@@ -26,13 +26,13 @@ This page is mainly intended as a personal memo.
 | 11/01/2026 | Shriver Hall, Baltimore, MD | Igor Levit | Sun, 5:30pm, Beethoven Piano Sonatas No.1, No.17, No.25, No.21 |
 | 12/24/2026 | Carnegie Hall, NYC | New York String Orchestra | Thu, 7:00pm, Beethoven, Overture to Die Geschöpfe des Prometheus, Symphony No.8 |
 | 01/15/2027 | Daniel and Joanna S. Rose Studio, NYC | Gilles Vonsattel | Fri, 7:30pm, Beethoven Piano Sonatas No.10, No.7, No.13, No.14 |
-| 01/24/2027 | Horowitz Center HCC, Columbia, MD |  | Sun, 4:00pm, Beethoven Trio in B-flat major, Op. 11 |
+| 01/24/2027 | Horowitz Center HCC, Columbia, MD | Poulenc Trio (Irina Kaplan Lande, piano; Aleh Remezau, oboe; Bryan Young, bassoon); Lia Purpura, poet | Sun, 4:00pm, Beethoven Trio in B-flat major, Op. 11 |
 | 03/11/2027 | Daniel and Joanna S. Rose Studio, NYC | Gilles Vonsattel | Thu, 7:30pm, Beethoven Piano Sonatas No.9, No.12, No.16, No.31 |
-| 03/12/2027 | Wolf Trap, Vienna, VA |  | Fri, 7:30pm, Beethoven Violin Sonata No.4 in A minor, Op.23, Cello Sonata No.3 in A major, Op. 69, Piano Trio in D major, Op.70 No.1 "Ghost" |
+| 03/12/2027 | Wolf Trap, Vienna, VA | Zukerman Trio (Pinchas Zukerman, violin; Amanda Forsyth, cello; Shai Wosner, piano) | Fri, 7:30pm, Beethoven Violin Sonata No.4 in A minor, Op.23, Cello Sonata No.3 in A major, Op. 69, Piano Trio in D major, Op.70 No.1 "Ghost" |
 | 04/09/2027 | Carnegie Hall, NYC | Igor Levit | Fri, 8pm, Beethoven Piano Sonatas No.4, No.9, No.10, No.24, No.26 |
 | 04/10/2027 | Carnegie Hall, NYC | Igor Levit | Sat, 8pm, Beethoven Piano Sonatas No.5, No.19, No.20, No.22, No.23 |
 | 04/11/2027 | Carnegie Hall, NYC | Igor Levit | Sun, 2pm, Beethoven Piano Sonatas No.3, No.8, No.11, No.17 |
-| 04/11/2027 | Alice Tully Hall, NYC |  | Sun, 5pm, Mozart Quintet in D major K.593, Brahms Quartet No.2 in A major, Op.26 |
+| 04/11/2027 | Alice Tully Hall, NYC | Chamber Music Society of Lincoln Center: Haochen Zhang, piano; Paul Huang and Danbi Um, violins; James Thompson, violin/viola; Milena Pájaro-van de Stadt, viola; David Requiro, cello | Sun, 5pm, Mozart Quintet in D major K.593, Brahms Quartet No.2 in A major, Op.26 |
 
 ## Concerts in the past seasons
 
