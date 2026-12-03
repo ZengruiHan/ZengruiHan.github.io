@@ -22,6 +22,4 @@ redirect_from:
 
 {% include random_quote.html %}
 
-{% include flag_counter.html %}
-
 <font size=1>(Last Update: 10/24/2026)</font>

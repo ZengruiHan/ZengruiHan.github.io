@@ -73,7 +73,7 @@ social:
 
 # Analytics
 analytics:
-  provider               :  "google-universal" # false (default), "google", "google-universal", "custom"
+  provider               : false # GA4 is loaded by _includes/head/custom.html.
   google:
     tracking_id          :
 
