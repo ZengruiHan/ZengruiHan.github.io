@@ -3,7 +3,7 @@
 <li>
   <details class="pub-details">
   <summary>
-  {{ p.title}}{% if p.coauthors %} (with {{ p.coauthors }}){% endif %}{% if p.venue %}, {% if p.type == "publication" %}<strong>{{ p.venue }}</strong>{% else %}<em>{{ p.venue }}</em>{% endif %}{% endif %}
+  <span class="publication-title">{{ p.title }}</span>{% if p.coauthors %} (with {{ p.coauthors }}){% endif %}{% if p.venue %}, {% if p.type == "publication" %}<strong>{{ p.venue }}</strong>{% else %}<em>{{ p.venue }}</em>{% endif %}{% endif %}
     {%- if p.year %} ({{ p.year }}){% endif %}{% if p.type == "preparation" %}, in preparation.{% endif %}{% if p.status %}, {{ p.status }}.{% elsif p.type == "preprint" and p.submitted == true and p.submitted_version == null %}, submitted.{% elsif p.type == "preprint" and p.submitted == true and p.submitted_version %}, <a href="{{ p.submitted_version }}">submitted version</a>.{% endif %}
   {% if p.doi or p.arxiv or p.url or p.pdf %}
     <span class="pub-links">
@@ -17,8 +17,8 @@
     </span>
   {% endif %}
   </summary>
-  <div class="pub-extra">
+  {% if p.summary %}<div class="pub-extra">
   {{ p.summary }}
-  </div>
+  </div>{% endif %}
   </details>
 </li>

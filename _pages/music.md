@@ -198,9 +198,25 @@ Total: 4
 ------------------------------------------------
 
 
-## "Beethoven Project"
+## Beethoven Project
 
-Current progress: $\frac{51 + \frac{1}{3}\ (\mathrm{Op.1}) + \frac{1}{3}\ (\mathrm{Op.2}) + \frac{1}{3}\ (\mathrm{Op.10}) + \frac{1}{3}\ (\mathrm{Op.12}) + \frac{1}{3}\ (\mathrm{Op.31}) + \frac{1}{2}\ (\mathrm{Op.70})}{135}\approx 39.4\%$.
+<p class="beethoven-progress">Current progress:
+  <span class="progress-equation">
+    <span class="progress-fraction">
+      <span class="progress-sum">
+        <span>51</span>
+        <span>+ ⅓ (Op.1)</span>
+        <span>+ ⅓ (Op.2)</span>
+        <span>+ ⅓ (Op.10)</span>
+        <span>+ ⅓ (Op.12)</span>
+        <span>+ ⅓ (Op.31)</span>
+        <span>+ ½ (Op.70)</span>
+      </span>
+      <span class="sr-only">all divided by </span>135
+    </span>
+    <span class="progress-result">≈ 39.4%.</span>
+  </span>
+</p>
 
 | opus | works | dates, locations, performers |
 | ---- | ---- | ---- |

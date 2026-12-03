@@ -1,0 +1,11 @@
+{% assign author = site.data.authors[page.author] | default: site.author %}
+<header class="profile-cover">
+  <div class="cover-inner">
+    <div class="cover-type">
+      {% if author.bio %}<p class="cover-role">{{ author.bio }}</p>{% endif %}
+      <h1>{{ author.name }}</h1>
+      {% if author.location %}<p class="cover-location"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> {{ author.location }}</p>{% endif %}
+    </div>
+    <div class="cover-engraving" aria-hidden="true"></div>
+  </div>
+</header>

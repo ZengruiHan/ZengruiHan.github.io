@@ -11,14 +11,14 @@ layout: compress
     {% include head/custom.html %}
   </head>
 
-  <body>
+  <body{% if page.url == "/" %} class="page-home"{% endif %}>
 
     {% include browser-upgrade.html %}
     {% include masthead.html %}
 
     {{ content }}
 
-    <div class="page__footer">
+    <div class="site-footer">
       <footer>
         {% include footer/custom.html %}
         {% include footer.html %}

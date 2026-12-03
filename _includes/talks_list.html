@@ -1,6 +1,6 @@
 {% assign talks = site.data.talks | sort: "date" | reverse %}
 
-<ul>
+<ul class="academic-entries talk-list">
   {% for p in talks %}
     {% include talks_item.html p=p %}
   {% endfor %}

@@ -1,24 +1,15 @@
-<div id="random-quote">
-  <div id="rq-text" class="rq-text"></div>
-  <div id="rq-source" class="rq-src"></div>
-</div>
-
-<script>
-document.addEventListener('DOMContentLoaded', () => {
-  const quotes = {{ site.data.quotes | jsonify }};
-  if (!Array.isArray(quotes) || quotes.length === 0) return;
-
-  const q = quotes[Math.floor(Math.random() * quotes.length)];
-
-  const textEl = document.getElementById('rq-text');
-  const srcEl  = document.getElementById('rq-source');
-  if (!textEl || !srcEl) return;
-
-  textEl.textContent = q.text || '';
-  srcEl.textContent  = q.source ? ('— ' + q.source) : '';
-});
-</script>
-
-<style>
-.random-quote .rq-source { text-align: right; }
-</style>
+{% assign quotes = site.data.quotes %}
+{% if quotes.size > 0 %}
+<blockquote id="random-quote" data-quotes="{{ quotes | jsonify | escape }}">
+  <div id="rq-text" class="rq-text">{{ quotes.first.text | escape }}</div>
+  <div class="rq-footer">
+    <div id="rq-source" class="rq-src">{% if quotes.first.source %}— {{ quotes.first.source | escape }}{% endif %}</div>
+    <button class="rq-toggle" type="button" aria-label="Pause quote rotation" hidden>
+      <i class="fas fa-pause" aria-hidden="true"></i>
+    </button>
+  </div>
+</blockquote>
+{% if quotes.size > 1 %}
+<script src="{{ '/assets/js/quotes.js' | relative_url }}" defer></script>
+{% endif %}
+{% endif %}

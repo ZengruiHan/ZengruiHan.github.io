@@ -1,0 +1,30 @@
+.page-home #main {
+  grid-template-columns: clamp(10.5rem, 20vw, 17rem) minmax(0, 1fr);
+}
+
+.page-home #main > .profile-aside { grid-column: 1; }
+.page-home #main > .profile-aside + .page { grid-column: 2; }
+
+.page-home #random-quote {
+  margin: 1.75rem 0 0.85rem;
+  padding: 0.9rem 0 0;
+  border: 0;
+  border-top: 1px solid var(--rule);
+  background: none;
+  color: var(--muted);
+}
+
+.page-home .rq-text { font-size: 1rem; }
+.page-home .rq-footer { margin-top: 0.2rem; }
+.page-home .rq-src { font-size: 0.8125rem; }
+
+.page-home .rq-toggle {
+  border-color: transparent;
+  color: var(--muted);
+}
+
+.page-home .rq-toggle:hover,
+.page-home .rq-toggle:focus-visible {
+  border-color: var(--rule);
+  color: var(--wine);
+}

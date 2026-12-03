@@ -1,6 +1,6 @@
 {% assign p = include.p %}
 
 <li>
-  {{ p.name}}{% if p.remark %} ({{p.remark}}){% endif %}{% if p.institution %}, {{ p.institution}}{% endif %}{% if p.location %}, {{ p.location}}{% endif %}{% if p.year %} {{ p.month }} {{ p.year }}{% endif %}
+  <span><span class="talk-name">{{ p.name }}</span>{% if p.remark %} ({{ p.remark }}){% endif %}{% if p.institution %}, {{ p.institution }}{% endif %}{% if p.location %}, {{ p.location }}{% endif %}</span>{% if p.year %} <span class="entry-date">{{ p.month }} {{ p.year }}</span>{% endif %}
 
 </li>

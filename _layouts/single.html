@@ -14,6 +14,8 @@ layout: default
   {% endunless %}
 {% endif %}
 
+{% if page.url == "/" %}{% include profile-cover.html %}{% endif %}
+
 <div id="main" role="main">
   {% include sidebar.html %}
 
@@ -26,7 +28,7 @@ layout: default
     <div class="page__inner-wrap">
       {% unless page.header.overlay_color or page.header.overlay_image %}
         <header>
-          {% if page.title %}<h1 class="page__title" itemprop="headline">{{ page.title | markdownify | remove: "<p>" | remove: "</p>" }}</h1>{% endif %}
+          {% if page.title %}{% if page.url == "/" %}<h2 class="page__title" itemprop="headline">{{ page.title }}</h2>{% else %}<h1 class="page__title" itemprop="headline">{{ page.title | markdownify | remove: "<p>" | remove: "</p>" }}</h1>{% endif %}{% endif %}
           {% if page.read_time %}
             <p class="page__meta"><i class="fa fa-clock-o" aria-hidden="true"></i> {% include read-time.html %}</p>
           {% endif %}

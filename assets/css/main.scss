@@ -23,16 +23,13 @@
 @import "tables";
 @import "buttons";
 @import "notices";
-@import "masthead";
 @import "navigation";
-@import "footer";
 @import "syntax";
 
 @import "forms";
 
 @import "page";
 @import "archive";
-@import "sidebar";
 
 @import "vendor/font-awesome/fontawesome";
 @import "vendor/font-awesome/solid";
@@ -40,31 +37,5 @@
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
 
-#random-quote{
-  text-align: right;      /* 整体向右对齐 */
-  font-size: 11px !important;      /* 缩小字体，可改 0.8em 更小 */
-  line-height: 1.35;
-  margin: 1rem 0;
-}
-
-#random-quote .rq-text{
-  font-style: italic;
-  white-space: pre-line;  /* 支持 \n 换行 */
-}
-
-#random-quote .rq-src{
-  margin-top: 0.25rem;
-  opacity: 0.85;
-  font-style: normal;
-  white-space: pre-line;
-}
-
-.pub-details summary {
-  cursor: text;
-  list-style: none;          /* 避免 summary 自己再产生 marker */
-}
-
-.pub-extra {
-  margin-left: 1.2em; /* 让展开内容和正文对齐/缩进更自然，可调 */
-  font-size: 14px;
-}
+@import "scholar";
+@import "scholar-archives";

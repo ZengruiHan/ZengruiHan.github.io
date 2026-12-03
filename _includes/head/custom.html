@@ -8,7 +8,10 @@
   gtag('config', 'G-N2JZEY7X7S');
 </script>
 
+{% endif %}
 <link rel="stylesheet" href="{{ '/assets/vendor/academicons-1.9.4/css/academicons.min.css' | relative_url }}">
-
-
+<link rel="icon" type="image/png" sizes="64x64" href="{{ '/assets/images/site-mark.png' | relative_url }}">
+{% assign design = site.homepage_style | default: "burgundy" %}
+{% if design != "burgundy" or page.url == "/" %}
+<link rel="stylesheet" href="{{ '/assets/designs/' | append: design | append: '.css' | relative_url }}">
 {% endif %}

@@ -1,5 +1,5 @@
 {% assign p = include.p %}
 
 <li>
-  {{ p.course_number}}: {{ p.title}}, {{ p.semester }} {{ p.year }}
+  <span><span class="course-number">{{ p.course_number }}</span>: {{ p.title }},</span> <span class="entry-date">{{ p.semester }} {{ p.year }}</span>
 </li>
