@@ -26,7 +26,7 @@
   pdf: ""
   note: ""
   summary: >-
-    We prove that Pfaffian double mirrors arising from skew forms on an odd-dimensional vector space have equal elliptic genera, as conjectured by Borisov and Libgober.
+    We prove that Pfaffian double mirrors in odd-dimensional cases have equal elliptic genera, as conjectured by Borisov and Libgober.
     The proof reduces the comparison of dual Calabi–Yau linear sections to a duality identity for the polarized elliptic genera of the ambient varieties.
 
 - title: "On the classification of topological toric surfaces and almost complex structures"
