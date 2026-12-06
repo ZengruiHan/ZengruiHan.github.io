@@ -1,7 +1,7 @@
-- title: "Elliptic genera of Pfaffian double mirrors and projective duality"
+- title: "Homological Projective Duality for Pfaffian varieties"
   coauthors: null
   year: null
-  date: 2026-10-22
+  date: 2026-12-06
   venue: null
   type: "preparation"
   submitted: false
@@ -11,6 +11,23 @@
   pdf: ""
   note: ""
   summary: null
+
+- title: "Elliptic genera of Pfaffian double mirrors and projective duality"
+  coauthors: null
+  year: null
+  date: 2026-10-22
+  venue: null
+  type: "preprint"
+  submitted: true
+  submitted_version: null
+  arxiv: null
+  doi: null
+  url: ""
+  pdf: ""
+  note: ""
+  summary: >-
+    We prove that Pfaffian double mirrors arising from skew forms on an odd-dimensional vector space have equal elliptic genera, as conjectured by Borisov and Libgober.
+    The proof reduces the comparison of dual Calabi–Yau linear sections to a duality identity for the polarized elliptic genera of the ambient varieties.
 
 - title: "On the classification of topological toric surfaces and almost complex structures"
   coauthors: "Amin Gholampour, Tristan Hübsch"
