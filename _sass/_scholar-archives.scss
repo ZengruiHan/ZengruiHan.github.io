@@ -69,6 +69,19 @@
     text-underline-offset: 0.18em;
   }
 
+  p:has(> .quiz-credit) {
+    text-wrap: pretty;
+  }
+
+  .quiz-credit {
+    display: inline-block;
+    margin-top: 0.25rem;
+    color: var(--muted);
+    font-size: 0.875rem;
+    line-height: 1.55;
+    text-wrap: balance;
+  }
+
   .academic-entries,
   .publication-list {
     margin: 1.25rem 0 2.5rem;

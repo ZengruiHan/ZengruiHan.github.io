@@ -10,7 +10,8 @@ author_profile: true
 
 This page is mainly intended as a personal memo.
 
-
+For fun, I also made a [classical music quiz]({{ '/music/quiz/' | relative_url }}). See how many pieces you can recognize by ear.<br />
+<small class="quiz-credit">Inspired by <a href="https://test-96774.web.app/">this quiz</a>, I built mine with GPT 6.3 astra.</small>
 
 ------------------------------------------------
 

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <title>Classical Music Quiz – Zengrui's Homepage</title>
+  <link rel="icon" href="assets/site-mark.png" type="image/png">
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="quiz.css">
+  <script defer src="assets/navigation.js"></script>
+  <script defer src="library.js"></script>
+  <script defer src="quiz.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="site-nav frame" aria-label="Main navigation">
+      <a class="site-name" href="../../"><span class="site-mark" aria-hidden="true"><span></span></span>Zengrui's Homepage</a>
+      <button class="nav-toggle" type="button" aria-controls="section-links" aria-expanded="false" aria-label="Navigation" hidden><span aria-hidden="true"></span></button>
+      <ul class="section-links" id="section-links">
+        <li><a href="../../research/">Research</a></li>
+        <li><a href="../../talks/">Talks</a></li>
+        <li><a href="../../teaching/">Teaching</a></li>
+        <li><a href="../" aria-current="location">Music &amp; Concerts</a></li>
+      </ul>
+    </nav>
+  </header>
+  <section class="profile-cover">
+    <div class="cover-inner intro">
+      <div class="cover-type"><p class="cover-role" id="kicker">Music &amp; Concerts</p><h1 id="title">Classical Music Quiz</h1><p class="cover-location" id="tagline">Listen to each excerpt and see how many you recognize.</p></div>
+      <img src="assets/record.svg" alt="" class="score-art" width="600" height="300">
+    </div>
+  </section>
+  <main class="frame" id="quiz">
+    <aside id="side">
+      <div class="progress">
+        <h2 id="round-label"></h2>
+        <button id="mode-picker" aria-haspopup="dialog" aria-controls="modal"></button>
+        <div class="level-panel">
+          <div id="quick-level" role="group" aria-label="Excerpt level" aria-describedby="level-cue"></div>
+          <div id="level-cue"></div>
+        </div>
+        <div id="progress-text"></div>
+        <div id="steps" aria-hidden="true"></div>
+        <div id="scoreline"></div>
+      </div>
+      <div class="tools">
+        <button id="settings" aria-haspopup="dialog"></button>
+        <button id="recordings" aria-haspopup="dialog"></button>
+      </div>
+    </aside>
+    <section class="question" aria-labelledby="prompt" id="question">
+      <header class="prompt-row">
+        <h2 id="prompt" tabindex="-1"></h2>
+        <button class="link" id="skip"></button>
+      </header>
+      <div class="player">
+        <audio id="audio" preload="auto"></audio>
+        <button type="button" id="play" class="play"></button>
+        <div class="timeline">
+          <div id="wave" aria-hidden="true"></div>
+          <input type="range" id="seek" min="0" max="20" step="0.05" value="0">
+        </div>
+        <span class="time"><span id="elapsed">0:00</span><span class="slash"> / </span><span id="length">0:20</span></span>
+        <div class="player-tools">
+          <button class="icon" id="replay"></button>
+          <button class="icon" id="volume"></button>
+        </div>
+      </div>
+      <p id="error" role="alert" hidden></p>
+      <div id="stage" hidden></div>
+      <div id="options" role="group" aria-labelledby="prompt"></div>
+      <div id="keyhelp"></div>
+      <section id="feedback" aria-live="polite" hidden></section>
+    </section>
+    <section id="results" hidden></section>
+  </main>
+  <noscript>Please enable JavaScript to play the listening quiz.</noscript>
+  <footer class="site-footer">
+    <div class="frame">
+      <a id="back" href="../"></a>
+      <span>© 2026 Zengrui Han</span>
+    </div>
+  </footer>
+  <dialog id="modal" aria-labelledby="modal-heading">
+    <div class="modal-head"><h2 id="modal-heading"></h2><button class="icon" id="close"></button></div>
+    <div id="modal-content"></div>
+  </dialog>
+  <audio id="audition" preload="none"></audio>
+</body>
+</html>
