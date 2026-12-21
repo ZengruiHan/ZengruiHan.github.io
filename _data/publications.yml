@@ -5,7 +5,7 @@
   venue: null
   type: "publication"
   submitted: false
-  arxiv: null
+  arxiv: "2612.29872"
   doi: null
   url: ""
   pdf: ""
