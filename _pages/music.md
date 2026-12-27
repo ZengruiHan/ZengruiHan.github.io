@@ -25,6 +25,8 @@ For fun, I also made a [classical music quiz]({{ '/music/quiz/' | relative_url }
 | 10/11/2026 | Marian Anderson Hall, Philadelphia, PA | Curtis Symphony Orchestra | Sun, 3pm, Beethoven Symphony No.8 in F major, Op.93 |
 | 10/25/2026 | Alice Tully Hall, NYC | Gilles Vonsattel | Sun, 5:00pm, Beethoven Piano Sonatas No.1, No.21, No.29 |
 | 11/01/2026 | Shriver Hall, Baltimore, MD | Igor Levit | Sun, 5:30pm, Beethoven Piano Sonatas No.1, No.17, No.25, No.21 |
+| 11/06/2026 | Dekelboum Concert Hall, Clarice Smith Performing Arts Center, College Park, MD | UMD Symphony Orchestra; David Neely, music director; Zlatomir Fung, cello | Fri, 8:00pm, Verdi Overture to La forza del destino; Elgar Cello Concerto in E minor, Op.85; Stravinsky The Firebird Suite (1919) |
+| 11/13/2026 | Dekelboum Concert Hall, Clarice Smith Performing Arts Center, College Park, MD | Baltimore Symphony Orchestra; Jonathon Heyward, conductor; Garrick Ohlsson, piano | Fri, 8:00pm, Brahms Piano Concerto No.2 in B-flat major, Op.83; Emilie Mayer Faust Overture; Dvořák The Golden Spinning Wheel |
 | 12/24/2026 | Carnegie Hall, NYC | New York String Orchestra | Thu, 7:00pm, Beethoven, Overture to Die Geschöpfe des Prometheus, Symphony No.8 |
 | 01/15/2027 | Daniel and Joanna S. Rose Studio, NYC | Gilles Vonsattel | Fri, 7:30pm, Beethoven Piano Sonatas No.10, No.7, No.13, No.14 |
 | 01/24/2027 | Horowitz Center HCC, Columbia, MD | Poulenc Trio (Irina Kaplan Lande, piano; Aleh Remezau, oboe; Bryan Young, bassoon); Lia Purpura, poet | Sun, 4:00pm, Beethoven Trio in B-flat major, Op. 11 |
@@ -125,7 +127,7 @@ Total: 39
 | 10/15/2023 | Severance Music Center, Cleveland, OH | Emerson String Quartet; Renée Fleming, soprano; Simone Dinnerstein, piano; Merle Dandridge, narrator | Sun, 7pm, Philip Glass Étude No.6; Beethoven String Quartet No.14 in C-sharp minor, Op.131; André Previn, Penelope (completed by David Fetherolf) |
 | 11/05/2023 | Fair Lawn Community Center Theater, Fair Lawn, NJ | Adelphi Orchestra; Kyunghun Kim, conductor; Nathan Meltzer, violin | Sun, 2pm, Mozart Overture to The Abduction from the Seraglio, K.384; Beethoven Violin Concerto in D major, Op.61; Haydn Symphony No.104 in D major, "London" |
 | 11/10/2023 | David Geffen Hall, NYC | New York Philharmonic; Stéphane Denève, conductor; Nikolaj Szeps-Znaider, violin; Kent Tritle, organ | Fri, 8pm, Carlos Simon, Fate Now Conquers; Beethoven Violin Concerto in D major, Op.61; Saint-Saëns Symphony No.3 in C minor, Op.78, "Organ" |
-| 11/17/2023 | Verizon Hall, Philadelphia, PA | Philadelphia Orchestra; David Robertson, conductor; Hai-Ye Ni, cello | Fri, 2pm, Reena Esmail, RE&#124;Member; Haydn Cello Concerto No.1 in C major, Hob.VIIb:1; Beethoven Symphony No.6 in F major, Op.68, "Pastoral" |
+| 11/18/2023 | Verizon Hall, Philadelphia, PA | Philadelphia Orchestra; David Robertson, conductor; Hai-Ye Ni, cello | Sat, 8pm, Reena Esmail, RE&#124;Member; Haydn Cello Concerto No.1 in C major, Hob.VIIb:1; Beethoven Symphony No.6 in F major, Op.68, "Pastoral" |
 | 12/01/2023 | Verizon Hall, Philadelphia, PA | Philadelphia Orchestra; Rafael Payare, conductor; Javier Perianes, piano | Fri, 2pm, Jimmy López Bellido, Ephemerae (Concerto for Piano and Orchestra); Mahler Symphony No.1 in D major |
 | 12/03/2023 | Verizon Hall, Philadelphia, PA | Staatskapelle Berlin; Yannick Nézet-Séguin, conductor | Sun, 7:30pm, Brahms Symphony No.3 in F major, Op.90; Symphony No.4 in E minor, Op.98 |
 | 01/05/2024 | David Geffen Hall, NYC | New York Philharmonic; Jaap van Zweden, conductor; Rudolf Buchbinder, piano | Fri, 2pm, Wagner Prelude to Act I of Die Meistersinger von Nürnberg; Beethoven Piano Concerto No.4 in G major, Op.58; Brahms Symphony No.4 in E minor, Op.98 |
@@ -205,7 +207,7 @@ Total: 4
   <span class="progress-equation">
     <span class="progress-fraction">
       <span class="progress-sum">
-        <span>51</span>
+        <span>52</span>
         <span>+ ⅓ (Op.1)</span>
         <span>+ ⅓ (Op.2)</span>
         <span>+ ⅓ (Op.10)</span>
@@ -215,7 +217,7 @@ Total: 4
       </span>
       <span class="sr-only">all divided by </span>135
     </span>
-    <span class="progress-result">≈ 39.4%.</span>
+    <span class="progress-result">≈ 40.1%.</span>
   </span>
 </p>
 
@@ -236,6 +238,7 @@ Total: 4
 | Op.31 | Piano Sonata No.17 in D minor, Op.31 No.2, "Tempest" | 11/01/2026, Igor Levit, Shriver Hall, Baltimore, MD |
 | Op.36 | Symphony No.2 in D major | 07/19/2026, Lenox MA, Boston Symphony Orchestra | 
 | Op.37 | Piano Concerto No.3 in C minor | 11/20/2024, NY Philharmonic & Yefim Bronfman, New York City, NY  |
+| Op.43 | Overture to Die Geschöpfe des Prometheus | 12/24/2026, New York String Orchestra, Carnegie Hall, NYC |
 | Op.47 | Sonata for Violin and Piano No. 9 in A major, "Kreutzer" | 02/24/2024, Itzhak Perlman, New Brunswick, NJ <br> 05/21/2026, Jennifer Koh & Thomas Sauer, Kennedy Center, Washington DC |
 | Op.53 | Piano Sonata No.21 in C major, "Waldstein" | 09/24/2024, Per Tengstrand, Princeton, NJ <br> 10/25/2026, Gilles Vonsattel, Alice Tully Hall, NYC <br> 11/01/2026, Igor Levit, Shriver Hall, Baltimore, MD |
 | Op.55 | Symphony No.3 in E flat major, "Eroica" | 09/25/2022, Brook Orchestra, Bound Brook, NJ (a terrible performance) <br> 10/10/2024, Adelphi Orchestra, Fair Lawn, NJ |
@@ -247,7 +250,7 @@ Total: 4
 | Op.62 | Coriolan Overture | 03/12/2025, Kaufman Center, New York City, NY <br> 08/01/2026, Phil Orch |
 | Op.66 | Variations on “Ein Mädchen oder Weibchen” from Mozart’s Die Zauberflöte |  04/24/2025, Curtis Institute of Music, Philadelphia, PA | 
 | Op.67 | Symphony No.5 in C minor | 03/19/2024, NY Philharmonic, New York City, NY <br> 06/17/2025, Philadelphia Orchestra, Philadelphia, PA <br> 08/01/2026, Phil Orch  |
-| Op.68 | Symphony No.6 in F major, "Pastoral" | 11/17/2023, Philadelphia Orchestra, Philadelphia, PA |
+| Op.68 | Symphony No.6 in F major, "Pastoral" | 11/18/2023, Philadelphia Orchestra, Philadelphia, PA |
 | Op.69 | Sonata in A major for Cello and Piano | 02/02/2025, Alice Tully Hall, NYC, NY |
 | Op.70 | Trio in E-flat major for Piano, Violin, and Cello, Op. 70, No. 2 | 01/26/2025, Alice Tully Hall, NYC, NY |
 | Op.72 | Fidelio | 03/07/2025, Metropolitan Opera, NYC, NY |
@@ -261,13 +264,13 @@ Total: 4
 | Op.86 | Mass in C major | 05/17/2025, Madison, NJ |
 | Op.90 | Piano Sonata No.27 in E minor | 05/15/2024, Evgeny Kissin, Philadelphia, PA |
 | Op.92 | Symphony No.7 in A major | 02/29/2024, Phil Orch, Philadelphia, PA <br> 03/12/2025, Kaufman Center, New York City, NY |
-| Op.93 | Symphony No.8 in F major | 10/11/2026, Curtis Institute Orchestra, Philadelphia, PA |
+| Op.93 | Symphony No.8 in F major | 10/11/2026, Curtis Institute Orchestra, Philadelphia, PA <br> 12/24/2026, New York String Orchestra, Carnegie Hall, NYC |
 | Op.95 | String Quartet No.11 in F minor, "Serioso" | 02/04/2025, Calidore String Quartet, NYC, Alice Tully Hall |
 | Op.96 | Sonata in G major for Violin and Piano | 02/02/2025, Alice Tully Hall, NYC, NY |
-| Op.102 | Sonata in C major for Cello and Piano, Op.102 No.1 <br> Sonata in D major for Cello and Piano, Op.102 No.2| 04/17/2025, Juilliard School, NYC <br> 05/06/2026, Alice Tully Hall, NYC |
+| Op.102 | Sonata in C major for Cello and Piano, Op.102 No.1 <br> Sonata in D major for Cello and Piano, Op.102 No.2 | 04/17/2025, Juilliard School, NYC <br> 05/06/2025, Alice Tully Hall, NYC |
 | Op.106 | Piano Sonata No.29 in B flat major, "Hammerklavier" | 10/12/2025, Marc-André Hamelin, College Park, MD <br> 10/25/2026, Gilles Vonsattel, Alice Tully Hall, NYC |
 | Op.110 | Piano Sonata No.31 in A flat major | 05/03/2024, Dame Imogen Cooper, NYC |
-| Op.111 | Piano Sonata No.32 in C minor | 03/13/2024, Danny Driver, Carnegie Hall, NYC |
+| Op.111 | Piano Sonata No.32 in C minor | 03/13/2025, Danny Driver, Carnegie Hall, NYC |
 | Op.118 | Elegischer Gesang | 08/14/2026, National Symphony Orchestra, Wolf Trap, Vienna, VA |
 | Op.120 | Diabelli Variations | 01/11/2026, Igor Levit, Washington D.C. |
 | Op.121a | 10 Variations on 'Ich bin der Schneider Kakadu' | 05/07/2025, Juilliard School, NYC |
